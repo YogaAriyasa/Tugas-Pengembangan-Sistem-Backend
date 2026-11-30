@@ -1,0 +1,14 @@
+1. centralauth_Session     e479216528031ece52bb2d87619faf78e479216528031ece52bb2d87619faf78        Session
+
+2. Penyimpanan tema gelap paling tepat menggunakan cookie karena merupakan preferensi tampilan pengguna yang perlu diingat
+ketika kembali mengunjungi website. Isi keranjang sebaiknya menggunakan session karena berisi data sementara selama
+pengguna berbelanja. Password harus disimpan dalam database dalam bentuk hash agar lebih aman dan dapat digunakan untuk
+proses autentikasi. Jumlah kunjungan sebaiknya disimpan dalam database agar jumlah kunjungan dapat dicatat dan dihitung
+secara berkelanjutan. Sementara itu, role user juga sebaiknya disimpan dalam database karena berfungsi untuk menentukan
+hak akses pengguna, seperti admin, kasir, dan pelanggan.
+
+3. Isi keranjang tamu sering hilang saat browser ditutup karena website biasanya menyimpan data keranjang menggunakan
+session yang bersifat sementara. Ketika browser ditutup, session dapat berakhir sehingga data keranjang tidak lagi
+tersedia. Namun, setelah pengguna login, isi keranjang biasanya disimpan atau dihubungkan dengan akun pengguna di database.
+Cookie dapat digunakan untuk mengenali pengguna melalui ID sesi atau token tertentu. Dengan demikian, ketika pengguna
+membuka kembali website dan login, sistem dapat mengambil kembali isi keranjang yang tersimpan di database.
