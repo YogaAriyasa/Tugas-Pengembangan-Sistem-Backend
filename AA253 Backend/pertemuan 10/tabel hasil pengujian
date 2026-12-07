@@ -1,0 +1,14 @@
+No.	Skenario	                            Hasil Diharapkan	                                                Hasil Aktual
+1	GET semua buku (Postman)	            200 OK – Data seluruh buku berhasil ditampilkan.	                200 OK – Data seluruh buku berhasil ditampilkan.
+2	GET tanpa API Key (Postman)	            401 Unauthorized – API Key tidak valid.	                            401 Unauthorized – API Key tidak valid.
+3	GET buku berdasarkan ID 1 (Postman)	    200 OK – Data buku berhasil ditampilkan.	                        200 OK – Data buku berhasil ditampilkan.
+4	GET buku berdasarkan ID 100 (Postman)	404 Not Found – Buku tidak ditemukan.	                            404 Not Found – Buku tidak ditemukan.
+5	POST tambah buku valid (Postman)	    201 Created – Buku berhasil ditambahkan.	                        201 Created – Buku berhasil ditambahkan.
+6	POST tanpa judul (Postman)	            400 Bad Request – Judul dan penulis wajib diisi.	                400 Bad Request – Judul dan penulis wajib diisi.
+7	POST dengan tahun tidak valid (Postman)	422 Unprocessable Entity – Tahun harus terdiri dari 4 digit angka.	422 Unprocessable Entity – Tahun harus terdiri dari 4 digit angka.
+8	PUT update buku ID 1 (Postman)	        200 OK – Buku berhasil diperbarui.	                                200 OK – Buku berhasil diperbarui.
+9	PUT update buku ID 100 (Postman)        404 Not Found – Buku tidak ditemukan.	                            404 Not Found – Buku tidak ditemukan.
+10	DELETE buku ID 1 (Postman)	            200 OK – Buku berhasil dihapus.	                                    200 OK – Buku berhasil dihapus.
+11	GET semua buku (cURL)	                200 OK – Data seluruh buku berhasil ditampilkan.	                200 OK – Data seluruh buku berhasil ditampilkan.
+12	POST tambah buku (cURL)	                201 Created – Buku berhasil ditambahkan.	                        201 Created – Buku berhasil ditambahkan.
+13	PUT update buku ID 100 (cURL)	        404 Not Found – Buku tidak ditemukan.	                            404 Not Found – Buku tidak ditemukan.

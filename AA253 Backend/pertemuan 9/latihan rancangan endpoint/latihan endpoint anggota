@@ -1,0 +1,5 @@
+GET	    /anggota.php	    Menampilkan semua anggota
+GET	    /anggota.php?id=1	Menampilkan detail anggota id 1
+POST	/anggota.php	    Menambahkan anggota
+PUT	    /anggota.php?id=1	Mengubah anggota id 1
+DELETE	/anggota.php?id=1	Menghapus anggota id 1

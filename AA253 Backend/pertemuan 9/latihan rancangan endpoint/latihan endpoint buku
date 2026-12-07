@@ -1,0 +1,5 @@
+GET	    /buku.php	    Menampilkan semua buku
+GET	    /buku.php?id=1	Menampilkan detail buku id 1
+POST	/buku.php	    Menambahkan buku
+PUT	    /buku.php?id=1	Mengubah buku id 1
+DELETE	/buku.php?id=1	Menghapus buku id 1

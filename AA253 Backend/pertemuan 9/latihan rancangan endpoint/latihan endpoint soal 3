@@ -1,0 +1,3 @@
+Metode HTTP     :     GET
+URL             :     /peminjaman.php?anggota_id=7
+Aksi            :     Menampilkan riwayat peminjaman anggota id 7

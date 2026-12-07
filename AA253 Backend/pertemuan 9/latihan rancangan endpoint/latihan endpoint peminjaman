@@ -1,0 +1,5 @@
+GET	    /peminjaman.php	        Menampilkan semua peminjaman
+GET	    /peminjaman.php?id=1	Menampilkan detail peminjaman id 1
+POST	/peminjaman.php	        Menambahkan peminjaman
+PUT	    /peminjaman.php?id=1	Mengubah peminjaman id 1
+DELETE	/peminjaman.php?id=1	Menghapus peminjaman id 1
